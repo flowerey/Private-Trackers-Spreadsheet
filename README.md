@@ -1,103 +1,138 @@
-<div align="center">
-<h1>🏴‍☠️ Private Trackers Spreadsheet</h1>
+# Private Tracker Index
 
-[![Live Site](https://img.shields.io/badge/🌐_Live_Site-hdvinnie.github.io-e74c3c?style=for-the-badge)](https://hdvinnie.github.io/Private-Trackers-Spreadsheet/)
-[![GitHub Stars](https://img.shields.io/github/stars/hdvinnie/Private-Trackers-Spreadsheet?style=for-the-badge&color=ffd700)](https://github.com/hdvinnie/Private-Trackers-Spreadsheet/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/hdvinnie/Private-Trackers-Spreadsheet?style=for-the-badge&color=3498db)](https://github.com/hdvinnie/Private-Trackers-Spreadsheet/network)
+A curated, research-backed directory of private BitTorrent tracker statistics. The static site lets you search, filter, sort, compare, and inspect tracker policies, software, categories, sources, and verification dates.
 
-*"A interactive database of private BitTorrent tracker statistics with sorting and filtering capabilities. Built using AlpineJS, HTML5 and CSS3"*
+- **Live site:** https://hdvinnie.github.io/Private-Trackers-Spreadsheet/
+- **Main dataset:** [`trackers.json`](trackers.json)
+- **Jackett metadata:** [`trackers2.json`](trackers2.json)
+- **Reconciliation report:** [`AUDIT.md`](AUDIT.md)
 
-</div>
+## Data model
 
----
+The project keeps curated statistics separate from Jackett metadata on purpose.
 
-## 📖 Overview
+| File | Responsibility |
+| --- | --- |
+| `trackers.json` | Public, curated tracker records. Edited by researchers and contributors. |
+| `trackers2.json` | Generated Jackett snapshot. Never contains curated statistics and never overwrites `trackers.json`. |
+| `config/categories.json` | Approved category taxonomy plus Jackett and legacy category mappings. |
+| `config/tracker-aliases.json` | Name aliases, duplicate rules, candidates, and removed trackers. |
+| `reports/jackett-sync-report.json` | Machine-readable sync output: merges, ignored names, missing mappings, errors. |
+| `reports/migration-report.json` | Record of the 2026 migration pass. |
 
-This project provides a user-friendly interface to explore and manage private BitTorrent tracker statistics. It allows users to sort, filter, and search through a wide range of trackers, making it easier to find the right one for their needs.
-The UI is built with AlpineJS, ensuring a lightweight and responsive experience. There is a dark and light mode toggle as well as a accent color switcher, allowing users to customize their viewing experience.
-The data is stored in a JSON format, making it easy to update and maintain.
-The data is sourced from user contributions and regularly updated using Jackett, ensuring that the information remains current and relevant.
+### `trackers.json` schema
 
----
+Top level:
 
-## 🏃‍♂️ Quick Start
-
-### 🌐 **View Online**
-Simply visit the [live site](https://hdvinnie.github.io/Private-Trackers-Spreadsheet/) to start exploring tracker data immediately.
-
-### 💻 **Local Development**
-
-```bash
-# Install Bun
-curl -fsSL https://bun.sh/install | bash
-
-# Clone the repository
-git clone https://github.com/hdvinnie/Private-Trackers-Spreadsheet.git
-
-# Navigate to project directory
-cd Private-Trackers-Spreadsheet
-
-# Install deps and start dev server
-bun install
-bun run dev
+```json
+{
+  "meta": {
+    "schemaVersion": 2,
+    "taxonomyVersion": 1,
+    "curated": true,
+    "lastMigration": "2026-12-18",
+    "trackerCount": 216
+  },
+  "trackers": []
+}
 ```
 
-### 💻 **Update trackers2.json from Jackett**
+Each tracker record keeps the original spreadsheet fields and adds explicit, normalized fields:
+
+| Field | Notes |
+| --- | --- |
+| `Name`, `Abbreviation` | Canonical display name and short name. |
+| `Type` | Display string derived from `Categories`, `Languages`, and `Regions`. |
+| `Codebase` | Normalized software name, or `-` when unknown. |
+| `Observatory Grade` | Normalized letter grade (`A+` … `F`) or `-`. |
+| `Users`, `Torrents`, `Peers` | Comma-formatted integer string, or `-` when not publicly verifiable. |
+| `Ratio`, `Ratio Diff`, `Freeleech`, `Points`, `Hit & Run` | `Yes` / `No` / `Partial` / `-`; difficulty uses `Easy`, `Moderate`, `Tough`, or `Unreasonable` (join only). |
+| `Birthdate` | Four-digit founding year, or `-`. |
+| `Join`, `Join Diff` | Normalized join methods in fixed order, plus joining difficulty. |
+| `Updated` | Date the statistics were last updated or verified against a dated source. |
+| `Verified` | Date the whole record was last checked. |
+| `Categories` | Array of values from the controlled taxonomy. |
+| `Languages`, `Regions` | Arrays kept separate from content categories. |
+| `Sources` | Array of `{ url, label, date, note? }` references. |
+| `Notes` | Optional note for approximations, conflicts, or source caveats. |
+
+### Controlled category taxonomy
+
+`Movies`, `TV`, `Anime`, `Music`, `Games`, `Software`, `Books`, `Audiobooks`, `Comics`, `Magazines`, `Education`, `Sports`, `Adult`, `General`, `Other`, `Theatre`, `Radio`.
+
+Languages and regions are stored in separate fields. Jackett categories are mapped centrally in `config/categories.json`; unmapped categories are reported by the sync script instead of being silently discarded.
+
+## Local development
 
 ```bash
+# Install Bun: https://bun.sh
+bun install
+bun run dev
+# Open http://127.0.0.1:3000
+```
+
+The site is dependency-free vanilla HTML, CSS, and JavaScript. It needs no build step. Open it through the local server, not `file://`, because browsers block `fetch()` on local files.
+
+### Commands
+
+| Command | Purpose |
+| --- | --- |
+| `bun run dev` | Serve the site at `http://127.0.0.1:3000`. |
+| `bun run validate` | Validate schemas, taxonomy, dates, numbers, duplicates, aliases, sources, and Jackett output. |
+| `bun run update:jackett` | Fetch upstream Jackett definitions, normalize and deduplicate them, and write `trackers2.json` plus the sync report. |
+| `bun run normalize` | Repeatable data migration/normalization script for `trackers.json`. |
+
+Set `GITHUB_TOKEN` when running the Jackett sync to raise GitHub API limits:
+
+```bash
+export GITHUB_TOKEN=ghp_yourtoken
 bun run update:jackett
 ```
 
-> Recommended: Increase GitHub API rate limits when running `npm run update:jackett`, set an access token:
->
-> macOS/Linux
-> ```bash
-> export GITHUB_TOKEN=ghp_yourtoken
-> ```
-> Windows (PowerShell)
-> ```powershell
-> $Env:GITHUB_TOKEN = "ghp_yourtoken"
-> ```
+## Jackett synchronization
 
----
+`read.js`:
 
-## 🤖 Automation
-- A weekly GitHub Action is used to update trackers2.json from Jackett and commit changes when a diff is present.
+1. Reads `trackers.json` read-only and builds an alias lookup from `config/tracker-aliases.json`.
+2. Downloads the current Jackett repository tree, YAML definitions, and C# indexers.
+3. Keeps only private trackers.
+4. Maps every Torznab category through `config/categories.json`.
+5. Merges API, 2FA, cookie, and known-name aliases into one record.
+6. Marks each unique Jackett tracker as:
+   - `matched` — linked to a curated record in `trackers.json`;
+   - `candidate` — established tracker pending more research;
+   - `excluded` — no independently verifiable public statistics; kept as an internal record only.
+7. Refuses to overwrite `trackers2.json` if the result is suspiciously smaller than the previous file or if too many fetch/parse errors occur.
 
----
+Public pages do **not** render excluded Jackett indexers as a second directory.
 
-### 📝 **How to Contribute**
+## Research rules
 
-1. **🍴 Fork the Repository**
-   ```bash
-   # Click the "Fork" button on GitHub or use:
-   gh repo fork hdvinnie/Private-Trackers-Spreadsheet
-   ```
+- Prefer official tracker announcements, tracker stat posts, dated community monitors, and dated reviews.
+- Record the date the figures were observed. If only a publication period is known, say so in `Notes` or `Sources`.
+- Never estimate a missing figure. Use `-` and explain only when useful.
+- Approximate counts must be labeled as approximate.
+- Where sources disagree, keep the dated snapshot and document the conflict.
+- Every updated or added record needs at least one source URL with a date.
+- Closed trackers are removed from `trackers.json` and recorded in `config/tracker-aliases.json` under `removedTrackers`.
 
-2. **🌿 Create a Feature Branch**
-   ```bash
-   git checkout -b feature/your-amazing-feature
-   ```
+## Automation
 
-3. **✨ Make Your Changes**
-   - Add new tracker data to `trackers.json`
-   - Improve the UI/UX
-   - Fix bugs or enhance features
-   - Update documentation
+`.github/workflows/update-jackett.yml` runs weekly and on demand:
 
+1. Validate the existing data.
+2. Run `bun run update:jackett`.
+3. Validate again.
+4. Commit only `trackers2.json` and `reports/jackett-sync-report.json` when they change.
 
-4. **🚀 Submit a Pull Request**
-   ```bash
-   git commit -m "add: amazing new feature"
-   git push origin feature/your-amazing-feature
-   ```
+The workflow never edits `trackers.json`.
 
----
+## Contributing
 
-<div align="center">
+1. Fork the repository and create a branch.
+2. Edit `trackers.json` for curated records or `config/` for taxonomy/alias changes.
+3. Run `bun run validate`.
+4. For a new tracker, include `Categories`, `Languages`, `Regions`, `Sources`, `Updated`, and `Verified`.
+5. Open a pull request describing the source of each changed figure.
 
-**Made with ❤️ by the private tracker community**
-
-*If you find this project useful, please consider giving it a ⭐ star on GitHub!*
-
-</div>
+If you own a listed tracker and want it removed, email hdinnovations@protonmail.com instead of using the issue tracker.

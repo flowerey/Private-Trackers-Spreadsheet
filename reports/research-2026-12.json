@@ -1,0 +1,1945 @@
+{
+  "date": "2026-12-18",
+  "entries": {
+    "ABTorrents": {
+      "fields": {
+        "Torrents": "740,000",
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178705-abtorrents-abt-e-learning-2026-review",
+          "label": "InviteHawk ABTorrents 2026 review",
+          "date": "2026-01-29",
+          "note": "Review-stated torrent count; users not stated."
+        }
+      ],
+      "updated": "2026-01-29"
+    },
+    "Aidoru!Online": {
+      "fields": {
+        "Users": "67,837",
+        "Torrents": "283,556"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/104-aidoru-online",
+          "label": "OpenSignup Aidoru!Online statistics post",
+          "date": "2026-01-15",
+          "note": "Site statistics quoted in post; live torrents 138,848."
+        }
+      ],
+      "updated": "2026-01-15"
+    },
+    "AlphaRatio": {
+      "fields": {
+        "Users": "27,085",
+        "Torrents": "364,942"
+      },
+      "sources": [
+        {
+          "url": "https://t0rrentinvites.com/showthread.php?tid=13538",
+          "label": "TorrentInvites AlphaRatio 2026 review",
+          "date": "2026-02-12"
+        }
+      ],
+      "updated": "2026-02-12"
+    },
+    "Anime Datenbank Tracker": {
+      "fields": {
+        "Users": "436",
+        "Torrents": "3,400",
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178347-anime-datenbank-tracker-adbt-anime-2026-review",
+          "label": "InviteHawk Anime Datenbank Tracker 2026 review",
+          "date": "2026-01-05",
+          "note": "Users 436 (maximum 3,200); maintain ratio Medium."
+        }
+      ],
+      "updated": "2026-01-05"
+    },
+    "AnimeTorrents": {
+      "fields": {
+        "Users": "16,176",
+        "Torrents": "26,650",
+        "Peers": "112,222"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/157-animetorrents",
+          "label": "OpenSignup AnimeTorrents statistics post",
+          "date": "2026-02-27",
+          "note": "Seeders 111,706 and leechers 516."
+        }
+      ],
+      "updated": "2026-02-27"
+    },
+    "AnimeWorld": {
+      "fields": {
+        "Users": "2,200",
+        "Torrents": "20,300",
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178657-animeworld-aw-anime-2026-review",
+          "label": "InviteHawk AnimeWorld 2026 review",
+          "date": "2026-01-25",
+          "note": "Review also states a 72-hour minimum seed time."
+        }
+      ],
+      "updated": "2026-01-25"
+    },
+    "Anthelion": {
+      "fields": {
+        "Users": "6,977",
+        "Torrents": "141,404",
+        "Peers": "920,679"
+      },
+      "sources": [
+        {
+          "url": "https://discuss.erk.gg/t/anthelion-ant-my-top-tier-movie-provider/24",
+          "label": "Erk community Anthelion statistics post",
+          "date": "2026-05-05",
+          "note": "Enabled users; peers = 919,806 seeders + 873 leechers."
+        }
+      ],
+      "updated": "2026-05-05"
+    },
+    "AsianDVDClub": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Birthdate": "2005"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178633-asiandvdclub-adc-dvd-bd-2026-review",
+          "label": "InviteHawk AsianDVDClub 2026 review",
+          "date": "2026-01-23",
+          "note": "Review lists maintain ratio Easy/Medium, bonus system, and tracker active since 2005."
+        }
+      ]
+    },
+    "BakaBT": {
+      "fields": {
+        "Users": "58,300",
+        "Torrents": "24,800"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178634-bakabt-bbt-anime-2026-review",
+          "label": "InviteHawk BakaBT 2026 review",
+          "date": "2026-01-23",
+          "note": "Review-stated approximate figures (58.3K users, 24.8K torrents)."
+        }
+      ],
+      "updated": "2026-01-23"
+    },
+    "Bemaniso": {
+      "fields": {
+        "Users": "10,100",
+        "Torrents": "25,600"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178635-bemanisows-general-2026-review",
+          "label": "InviteHawk Bemaniso 2026 review",
+          "date": "2026-01-23",
+          "note": "Review-stated approximate figures (10.1K users, 25.6K torrents)."
+        }
+      ],
+      "updated": "2026-01-23"
+    },
+    "BitPorn": {
+      "fields": {
+        "Birthdate": "2016"
+      },
+      "sources": [
+        {
+          "url": "https://telegram.me/s/PrivateTrackersList?before=907",
+          "label": "Private Trackers List BitPorn launch note",
+          "date": "2026-04-22",
+          "note": "BitPorn announcement says it originally launched in 2016."
+        }
+      ]
+    },
+    "BitTorrentFiles": {
+      "fields": {
+        "Torrents": "137,900"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178451-bittorrentfiles-btf-general-2026-review",
+          "label": "InviteHawk BitTorrentFiles 2026 review",
+          "date": "2026-01-08",
+          "note": "Review-stated approximate torrent count (137.9K); users and peers not stated."
+        }
+      ],
+      "updated": "2026-01-08"
+    },
+    "BrasilTracker": {
+      "fields": {
+        "Birthdate": "2018"
+      },
+      "sources": [
+        {
+          "url": "https://pirataria.link/trackers",
+          "label": "Pirataria.link Brazilian tracker list",
+          "date": "2025-08-30",
+          "note": "States active since 2018; page is undated, so date is observation date."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/175029-brasil-tracker-general-2025-review",
+          "label": "InviteHawk BrasilTracker 2025 review",
+          "date": "2025-02-05",
+          "note": "Confirms bonus system, H&R rule, and Gazelle."
+        }
+      ]
+    },
+    "BrokenStones": {
+      "fields": {
+        "Users": "11,000",
+        "Torrents": "42,000"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178314-brokenstones-brks-apple-apps-2026-review",
+          "label": "InviteHawk BrokenStones 2026 review",
+          "date": "2026-01-03",
+          "note": "About 11K registered users and more than 42K torrents."
+        }
+      ],
+      "updated": "2026-01-03"
+    },
+    "CapybaraBR": {
+      "fields": {
+        "Users": "5,286",
+        "Torrents": "45,146",
+        "Peers": "106,604"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/33-capybarabr",
+          "label": "OpenSignup CapybaraBR statistics post",
+          "date": "2025-12-18",
+          "note": "Seeders 106,197 and leechers 407."
+        },
+        {
+          "url": "https://opensignup.xyz/posts/199-capybarabr",
+          "label": "OpenSignup CapybaraBR statistics post",
+          "date": "2026-04-01",
+          "note": "Post lists 5,286 users and 45,146 torrents; peer count not published."
+        }
+      ],
+      "updated": "2026-04-01"
+    },
+    "CarPT": {
+      "fields": {
+        "Peers": "203,745",
+        "Freeleech": "Partial",
+        "Hit & Run": "Yes",
+        "Birthdate": "2022"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1wq2q3t/carpt_chinese_general_tracker_opensignups_until/",
+          "label": "r/OpenSignups CarPT open-signup post",
+          "date": "2026-10-01",
+          "note": "Peers = 198,490 seeders + 5,255 leechers; freeleech during site-wide windows."
+        },
+        {
+          "url": "https://carpt.net/rules.php",
+          "label": "CarPT official rules",
+          "date": "2026-12-18",
+          "note": "Official H&R rule: seed 24h within 10 days or upload at least 10x size."
+        },
+        {
+          "url": "https://www.ptyqm.com/31797.html",
+          "label": "PTYQM CarPT anniversary post",
+          "date": "2026-05-06",
+          "note": "Site opened 2022-05-04."
+        }
+      ],
+      "updated": "2026-12-18"
+    },
+    "Cathode-Ray.Tube": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178453-cathode-raytube-ctr-movies-tv-2026-review",
+          "label": "InviteHawk Cathode-Ray.Tube 2026 review",
+          "date": "2026-01-08",
+          "note": "Review lists maintain ratio Easy/Medium."
+        }
+      ]
+    },
+    "CGPeers": {
+      "fields": {
+        "Users": "156,953",
+        "Torrents": "53,057",
+        "Peers": "248,172"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1pnis9y/cg_peers_is_accepting_applications_via_discord/",
+          "label": "r/OpenSignups CGPeers application post",
+          "date": "2026-01-15",
+          "note": "Seeders 233,042 and leechers 15,130."
+        }
+      ],
+      "updated": "2026-01-15"
+    },
+    "Cinemageddon": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Hit & Run": "No",
+        "Birthdate": "2007",
+        "Codebase": "Custom"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178311-cinemageddon-cg-movies-2026-review",
+          "label": "InviteHawk Cinemageddon 2026 review",
+          "date": "2026-01-03",
+          "note": "Maintain ratio Easy/Medium; freeleech picks and bonus credits available."
+        },
+        {
+          "url": "http://cinemageddon.net/docs/rules.txt",
+          "label": "Cinemageddon official rules",
+          "date": "2026-12-18",
+          "note": "Requires a good ratio and seeding own uploads; no explicit H&R penalty rule found."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/37510-cinemageddon-cg-2015",
+          "label": "InviteHawk Cinemageddon 2015 review",
+          "date": "2015-01-17",
+          "note": "States Cinemageddon was founded in 2007."
+        },
+        {
+          "url": "https://githubhelp.com/bitglows/tracker-tracker",
+          "label": "Third-party tracker adapter list",
+          "date": "2026-12-18",
+          "note": "Lists Cinemageddon as Custom codebase; not confirmed by tracker staff."
+        }
+      ]
+    },
+    "Coastal Music Crew": {
+      "fields": {
+        "Torrents": "24,000"
+      },
+      "sources": [
+        {
+          "url": "https://www.sb-innovation.de/showthread.php?35824-Liste-aktueller-deutscher-Torrent-Tracker-V2",
+          "label": "SB-Innovation German tracker list",
+          "date": "2026-11-09",
+          "note": "About 24,000 torrents, 11,000 active; user count not listed."
+        }
+      ],
+      "updated": "2026-11-09"
+    },
+    "CzTeam": {
+      "fields": {
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://autobrr.com/filters/freeleech",
+          "label": "autobrr freeleech filter table",
+          "date": "2026-12-10",
+          "note": "Lists CzTeam as supporting freeleech filtering; official FAQ confirms freeleech torrents."
+        },
+        {
+          "url": "https://czteam.me/faq.php",
+          "label": "CzTeam official FAQ",
+          "date": "2026-12-18",
+          "note": "FAQ says freeleech torrents do not count against ratio."
+        }
+      ],
+      "updated": "2026-12-18"
+    },
+    "DanishBytes": {
+      "fields": {
+        "Users": "15,238",
+        "Torrents": "91,410"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1rcii7f/danishbytes_open_signups/",
+          "label": "r/OpenSignups DanishBytes open-signup post",
+          "date": "2026-02-23",
+          "note": "Post reported 15,238 users, 91,410 torrents, and 673,055 seeders; leechers were not stated."
+        }
+      ],
+      "updated": "2026-02-23"
+    },
+    "DarkPeers": {
+      "fields": {
+        "Users": "6,945",
+        "Torrents": "113,713",
+        "Peers": "719,673"
+      },
+      "sources": [
+        {
+          "url": "https://trackersignup.org/posts/280-darkpeers",
+          "label": "TrackerSignup DarkPeers statistics post",
+          "date": "2026-08-09",
+          "note": "Users reported as active; peers = 718,644 seeders + 1,029 leechers."
+        }
+      ],
+      "updated": "2026-08-09"
+    },
+    "DasUnerwartete": {
+      "fields": {
+        "Users": "963",
+        "Torrents": "13,945",
+        "Peers": "15,981",
+        "Birthdate": "2010"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/76-dasunerwartete",
+          "label": "OpenSignup DasUnerwartete statistics post",
+          "date": "2025-12-30",
+          "note": "Peers = 15,852 seeders + 129 leechers; 449 active users in 24 hours."
+        },
+        {
+          "url": "https://telegram.me/s/PrivateTrackersList?before=987",
+          "label": "Private Trackers List DasUnerwartete note",
+          "date": "2025-12-30",
+          "note": "Feed says the tracker has been online since 2010; not confirmed on an official page."
+        }
+      ],
+      "updated": "2025-12-30"
+    },
+    "DesiTorrents": {
+      "fields": {
+        "Users": "3,889",
+        "Torrents": "40,298",
+        "Peers": "79,284",
+        "Hit & Run": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://trackersignup.org/posts/335-desitorrents",
+          "label": "TrackerSignup DesiTorrents statistics post",
+          "date": "2026-11-07",
+          "note": "Users 3,889 of 6,000 limit; peers = 78,654 seeders + 630 leechers."
+        },
+        {
+          "url": "https://t0rrentinvites.com/showthread.php?tid=8246",
+          "label": "TorrentInvites DesiTorrents review",
+          "date": "2025-12-08",
+          "note": "Review says every torrent must be seeded 7 days regardless of ratio."
+        }
+      ],
+      "updated": "2026-11-07"
+    },
+    "DICMusic": {
+      "fields": {
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178454-dicmusic-dic-music-2026-review",
+          "label": "InviteHawk DICMusic 2026 review",
+          "date": "2026-01-08",
+          "note": "Review lists maintain ratio Medium/Hard."
+        }
+      ]
+    },
+    "DocsPedia.world": {
+      "fields": {
+        "Ratio": "Yes",
+        "Freeleech": "Partial",
+        "Points": "Yes",
+        "Hit & Run": "Yes",
+        "Codebase": "TBDev"
+      },
+      "sources": [
+        {
+          "url": "https://docspedia.world/rules.php",
+          "label": "DocsPedia.world official rules",
+          "date": "2026-12-18",
+          "note": "Requires seeding 48 hours or to 1:1 and awards bonus points for seeding; low ratio can lead to a ban."
+        },
+        {
+          "url": "https://docspedia.world/faq_nologin.php",
+          "label": "DocsPedia.world official FAQ",
+          "date": "2026-12-18",
+          "note": "FAQ says source snapshots are available on TbDEV."
+        },
+        {
+          "url": "https://www.reddit.com/r/trackers/comments/1fbfkqp/docspedia/",
+          "label": "r/trackers DocsPedia discussion",
+          "date": "2024-09-07",
+          "note": "Users report per-torrent freeleech flags; no site-wide freeleech documented."
+        }
+      ],
+      "updated": "2026-12-18"
+    },
+    "DreadVault": {
+      "fields": {
+        "Users": "2,523",
+        "Torrents": "7,789",
+        "Peers": "33,801"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/IPT",
+          "label": "r/IPT DreadVault promotion post",
+          "date": "2026-10-31",
+          "note": "Post dated October 2026 with registration open until 1 November; exact day not captured, so 2026-10-31 is an approximate observation date."
+        }
+      ],
+      "updated": "2026-10-31"
+    },
+    "F1Carreras": {
+      "fields": {
+        "Users": "3,686",
+        "Torrents": "4,650",
+        "Peers": "11,480"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/173-f1carreras",
+          "label": "OpenSignup F1Carreras statistics post",
+          "date": "2026-03-12",
+          "note": "Active users 3,253; peers = 11,445 seeders + 35 leechers."
+        }
+      ],
+      "updated": "2026-03-12"
+    },
+    "F1GP": {
+      "fields": {
+        "Codebase": "UNIT3D"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Jackett/Jackett/pull/16214",
+          "label": "Jackett F1GP definition pull request",
+          "date": "2025-10-04",
+          "note": "PR adds engine tag and description for F1GP."
+        }
+      ]
+    },
+    "Fappaizuri": {
+      "fields": {
+        "Ratio": "Yes",
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://old.reddit.com/r/OpenSignups/comments/1p14xy0/fappaizuri/",
+          "label": "r/OpenSignups Fappaizuri post",
+          "date": "2025-11-30",
+          "note": "Post is from November 2025; exact day not captured. Lists all users 2,870 of 4,000, torrents 9,600, peers 15,401, ratio based, and freeleech."
+        }
+      ]
+    },
+    "GazelleGames": {
+      "fields": {
+        "Users": "23,500",
+        "Torrents": "551,900"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178961-gazellegames-ggn-games-2026-review",
+          "label": "InviteHawk GazelleGames 2026 review",
+          "date": "2026-02-23",
+          "note": "Review states 23.5K users (maximum 30K) and 551.9K torrents."
+        }
+      ],
+      "updated": "2026-02-23"
+    },
+    "GGPT": {
+      "fields": {
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Hit & Run": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Jackett/Jackett/issues/15800",
+          "label": "Jackett GGPT issue",
+          "date": "2025-01-05",
+          "note": "Lists NexusPHP engine, 48h minimum seed time or 2.0 ratio, and bonus points."
+        }
+      ]
+    },
+    "GreatPosterWall": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178450-great-poster-wall-gpw-movies-2026-review",
+          "label": "InviteHawk GreatPosterWall 2026 review",
+          "date": "2026-01-08",
+          "note": "Review lists maintain ratio Easy."
+        }
+      ]
+    },
+    "HD-Forever": {
+      "fields": {
+        "Users": "2,400",
+        "Torrents": "34,900"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178663-hd-forever-hd-f-high-definition-2026-review",
+          "label": "InviteHawk HD-Forever 2026 review",
+          "date": "2026-01-25",
+          "note": "Review states 2.4K users (maximum 5K) and 34.9K torrents; peers not stated."
+        }
+      ],
+      "updated": "2026-01-25"
+    },
+    "HDSky": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Birthdate": "2013"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178340-hdsky-hds-high-definition-hd-2026-review",
+          "label": "InviteHawk HDSky 2026 review",
+          "date": "2026-01-05",
+          "note": "Review lists freeleech, bonus points, and maintain ratio Medium/Hard."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/119933-hdsky-hds-hd-2020-review",
+          "label": "InviteHawk HDSky 2020 review",
+          "date": "2019-12-27",
+          "note": "Review says tracker has existed since 2013."
+        }
+      ]
+    },
+    "Immortuos": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Birthdate": "2019"
+      },
+      "sources": [
+        {
+          "url": "https://t0rrentinvites.com/showthread.php?tid=14242",
+          "label": "TorrentInvites Immortuos 2026 review",
+          "date": "2026-03-28",
+          "note": "Review lists maintain ratio Easy/Medium and a bonus system."
+        },
+        {
+          "url": "https://tarnkappe.info/artikel/szene/immortuos-neuer-p2p-tracker-oeffnet-34927.html",
+          "label": "Tarnkappe Immortuos launch article",
+          "date": "2019-06-27",
+          "note": "Article announces the tracker opening in June 2019."
+        }
+      ]
+    },
+    "iNSANE": {
+      "fields": {
+        "Codebase": "Custom"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/autobrr/autobrr/blob/develop/internal/indexer/definitions/insane.yaml",
+          "label": "autobrr iNSANE indexer definition",
+          "date": "2025-05-26",
+          "note": "Definition comment says source: custom. Rate ratio treats tracker as ratioless."
+        }
+      ]
+    },
+    "ItaTorrents": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Easy",
+        "Points": "Yes",
+        "Users": "14,587",
+        "Torrents": "36,106",
+        "Peers": "66,421"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/175019-itatorrents-it-general-2025-review",
+          "label": "InviteHawk ItaTorrents 2025 review",
+          "date": "2025-02-05",
+          "note": "Review lists ratio based, maintain ratio Easy, and bonus system Yes."
+        },
+        {
+          "url": "https://opensignup.xyz/posts/208-itatorrents",
+          "label": "OpenSignup ItaTorrents statistics post",
+          "date": "2026-04-09",
+          "note": "Users all 14,587 (3,990 active); 65,324 seeders and 1,097 leechers."
+        }
+      ],
+      "updated": "2026-04-09"
+    },
+    "JME-REUNIT3D": {
+      "fields": {
+        "Users": "1,450",
+        "Torrents": "7,484",
+        "Peers": "9,181",
+        "Ratio Diff": "Easy",
+        "Join Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/88-jme-reunit3d",
+          "label": "OpenSignup JME-REUNIT3D statistics post",
+          "date": "2026-01-04",
+          "note": "Active users 343; peers = 9,174 seeders + 7 leechers."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/170523-jme-reunit3d-general-2024-review",
+          "label": "InviteHawk JME-REUNIT3D 2024 review",
+          "date": "2024-05-20",
+          "note": "Review lists maintain ratio Easy."
+        },
+        {
+          "url": "https://jme-reunit3d.de/application",
+          "label": "JME-REUNIT3D application page",
+          "date": "2026-01-04",
+          "note": "Application requires invite or ratio proofs; classified Moderate."
+        }
+      ],
+      "updated": "2026-01-04"
+    },
+    "JPopsuki": {
+      "fields": {
+        "Users": "195,800",
+        "Torrents": "465,800",
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178671-jpopsuki-jps-music-2026-review",
+          "label": "InviteHawk JPopsuki 2026 review",
+          "date": "2026-01-26",
+          "note": "Review states 195.8K users, 465.8K torrents, and maintain ratio Medium; peers not given."
+        }
+      ],
+      "updated": "2026-01-26"
+    },
+    "Keep Friends": {
+      "fields": {
+        "Freeleech": "Partial",
+        "Join Diff": "Tough",
+        "Birthdate": "2012"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178339-keepfriends-keepfrds-high-definition-hd-2026-review",
+          "label": "InviteHawk Keep Friends 2026 review",
+          "date": "2026-01-05",
+          "note": "New torrents are freeleech for 2 days then 50% free; invites cost 200K bonus points and are not easy to get."
+        },
+        {
+          "url": "https://ptyqm.com/22126.html",
+          "label": "PTYQM Keep Friends anniversary post",
+          "date": "2016-08-04",
+          "note": "Anniversary posts date the tracker's founding to 2012."
+        }
+      ],
+      "updated": "2026-01-05"
+    },
+    "KrayTracker": {
+      "fields": {
+        "Hit & Run": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178418-kraytracker-kt-music-2026-review",
+          "label": "InviteHawk KrayTracker 2026 review",
+          "date": "2026-01-07",
+          "note": "Review says snatched torrents must be seeded at least 48 hours."
+        }
+      ]
+    },
+    "Last Digital Underground": {
+      "fields": {
+        "Users": "6,766",
+        "Peers": "152,370"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/236-theldu",
+          "label": "OpenSignup The LDU statistics post",
+          "date": "2026-05-12",
+          "note": "Peers = 151,622 seeders + 748 leechers; total torrent count not stated in post."
+        }
+      ],
+      "updated": "2026-05-12"
+    },
+    "Lat-Team": {
+      "fields": {
+        "Users": "7,176",
+        "Torrents": "48,287",
+        "Ratio Diff": "Easy",
+        "Birthdate": "2021"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/271-lat-team",
+          "label": "OpenSignup Lat-Team statistics post",
+          "date": "2026-07-12",
+          "note": "Refreshes user and torrent counts."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/178466-lat-team-movies-tv-2026-review",
+          "label": "InviteHawk Lat-Team 2026 review",
+          "date": "2026-01-08",
+          "note": "Review lists maintain ratio Easy and tracker launched in 2021."
+        }
+      ],
+      "updated": "2026-07-12"
+    },
+    "LegacyHD": {
+      "fields": {
+        "Birthdate": "2015"
+      },
+      "sources": [
+        {
+          "url": "https://opentrackers.org/hd4free/",
+          "label": "OpenTrackers HD4Free listing",
+          "date": "2020-01-30",
+          "note": "LegacyHD was formerly HD4Free, launched in January 2015."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/132532-legacyhd-lhd-hd-2020-review",
+          "label": "InviteHawk LegacyHD 2020 review",
+          "date": "2020-01-30",
+          "note": "Review covers the tracker after its 2015 launch."
+        }
+      ]
+    },
+    "Libble": {
+      "fields": {
+        "Users": "1,999",
+        "Torrents": "40,710",
+        "Peers": "31,710"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/86-libble",
+          "label": "OpenSignup Libble statistics post",
+          "date": "2026-01-03",
+          "note": "Peers = 29,723 seeders + 1,987 leechers; tracker is ratioless."
+        }
+      ],
+      "updated": "2026-01-03"
+    },
+    "LosslessClub": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Hit & Run": "Yes",
+        "Birthdate": "2008",
+        "Codebase": "Custom"
+      },
+      "sources": [
+        {
+          "url": "https://losslessclub.com/index.php",
+          "label": "LosslessClub official home page",
+          "date": "2026-12-18",
+          "note": "Footer shows copyright 2008-2026; live statistics were recorded separately."
+        },
+        {
+          "url": "https://losslessclub.com/faq.php",
+          "label": "LosslessClub official FAQ",
+          "date": "2026-12-18",
+          "note": "Confirms freeleech, bonus points, and H&R seeding rule."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/170474-losslessclub-lc-music-2024-review",
+          "label": "InviteHawk LosslessClub 2024 review",
+          "date": "2024-05-01",
+          "note": "Review lists maintain ratio Easy and Custom script."
+        }
+      ]
+    },
+    "M-Team": {
+      "fields": {
+        "Birthdate": "2012"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178761-m-team-mt-general-hd-2026-review",
+          "label": "InviteHawk M-Team 2026 review",
+          "date": "2026-02-03",
+          "note": "Review states tracker activity of 14 years; launch announcement is dated 2012-03-15."
+        }
+      ]
+    },
+    "MaDs Revolution": {
+      "fields": {
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/120165-madsrevolution-mads-general-2020-review",
+          "label": "InviteHawk MaDs Revolution 2020 review",
+          "date": "2019-12-30",
+          "note": "Review lists seed difficulty Medium."
+        }
+      ]
+    },
+    "Malayabits": {
+      "fields": {
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178916-malayabits-general-2026-review",
+          "label": "InviteHawk Malayabits 2026 review",
+          "date": "2026-11-06",
+          "note": "Review lists maintain ratio Medium."
+        }
+      ]
+    },
+    "Milkie": {
+      "fields": {
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1cgzfkq/milkie/",
+          "label": "r/OpenSignups Milkie post",
+          "date": "2024-05-13",
+          "note": "Post lists tracker as ratio-less and Freeleech; freeleech has little practical effect on a ratioless tracker."
+        }
+      ]
+    },
+    "Milnueve": {
+      "fields": {
+        "Birthdate": "2026"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Jackett/Jackett/issues/16789",
+          "label": "Jackett Milnueve issue",
+          "date": "2026-05-03",
+          "note": "Describes Milnueve as a new Spanish general tracker with registrations in May 2026."
+        }
+      ]
+    },
+    "MojBlink": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/138470-mojblink-mb-general-2021-review",
+          "label": "InviteHawk MojBlink 2021 review",
+          "date": "2020-12-25",
+          "note": "Review lists seed difficulty Easy."
+        }
+      ]
+    },
+    "MusicVids": {
+      "fields": {
+        "Codebase": "Custom"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178765-musicvids-mv-music-videos-2026-review",
+          "label": "InviteHawk MusicVids 2026 review",
+          "date": "2026-02-03",
+          "note": "Review table lists PHP script Custom."
+        }
+      ]
+    },
+    "MyAnonaMouse": {
+      "fields": {
+        "Users": "116,256",
+        "Torrents": "1,135,895",
+        "Peers": "18,033,726"
+      },
+      "sources": [
+        {
+          "url": "https://discuss.erk.gg/t/mam-myanonamouse-the-books-and-audio-tracker/22",
+          "label": "Erk community MyAnonaMouse statistics post",
+          "date": "2026-04-28",
+          "note": "Dated member statistics write-up; 12,974 leechers."
+        }
+      ],
+      "updated": "2026-04-28"
+    },
+    "MySpleen": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Freeleech": "Partial"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178456-myspleen-ms-movies-tv-2026-review",
+          "label": "InviteHawk MySpleen 2026 review",
+          "date": "2026-01-08",
+          "note": "Review lists maintain ratio Easy, freeleech torrents exist, and no bonus system."
+        },
+        {
+          "url": "https://github.com/Jackett/Jackett/releases/tag/v0.7.832",
+          "label": "Jackett release adding MySpleen global freeleech check",
+          "date": "2016-12-29",
+          "note": "Shows global freeleech events are supported; classified Partial."
+        }
+      ]
+    },
+    "nCore": {
+      "fields": {
+        "Users": "392,303",
+        "Torrents": "739,867",
+        "Peers": "10,636,445",
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/45-ncore",
+          "label": "OpenSignup nCore statistics post",
+          "date": "2025-12-22",
+          "note": "Peers = 10,061,347 seeders + 575,098 leechers."
+        },
+        {
+          "url": "https://github.com/Prowlarr/Indexers/issues/692",
+          "label": "Prowlarr nCore indexer issue",
+          "date": "2025-11-18",
+          "note": "Indexer treats downloads as freeleech; tracker is ratioless with a seed-time rule."
+        }
+      ],
+      "updated": "2025-12-22"
+    },
+    "Nebulance": {
+      "fields": {
+        "Users": "3,425",
+        "Torrents": "48,327",
+        "Peers": "216,612"
+      },
+      "sources": [
+        {
+          "url": "https://discuss.erk.gg/t/nebulance-nbl-my-top-tier-tv-provider/27",
+          "label": "Erk community Nebulance statistics post",
+          "date": "2026-05-06",
+          "note": "Peers = 216,381 seeders + 231 leechers; user cap 5,000."
+        }
+      ],
+      "updated": "2026-05-06"
+    },
+    "New Propaganda": {
+      "fields": {
+        "Users": "1,500",
+        "Torrents": "20,100",
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/179240-new-propaganda-np-general-2026-review",
+          "label": "InviteHawk New Propaganda 2026 review",
+          "date": "2026-03-31",
+          "note": "Review states 1.5K users, 20.1K torrents, maintain ratio Easy, and bonus available."
+        }
+      ],
+      "updated": "2026-03-31"
+    },
+    "New Real World": {
+      "fields": {
+        "Torrents": "51,000"
+      },
+      "sources": [
+        {
+          "url": "https://www.sb-innovation.de/showthread.php?35824-Liste-aktueller-deutscher-Torrent-Tracker-V2",
+          "label": "SB-Innovation German tracker list",
+          "date": "2026-11-09",
+          "note": "Lists about 51,000 total torrents; users and peers not listed."
+        }
+      ],
+      "updated": "2026-11-09"
+    },
+    "NewHeaven": {
+      "fields": {
+        "Users": "1,800",
+        "Torrents": "34,000",
+        "Ratio Diff": "Tough",
+        "Birthdate": "2004"
+      },
+      "sources": [
+        {
+          "url": "https://www.sb-innovation.de/showthread.php?35824-Liste-aktueller-deutscher-Torrent-Tracker-V2",
+          "label": "SB-Innovation German tracker list",
+          "date": "2026-11-09",
+          "note": "Lists about 1,800 users and 34,000 total torrents (33,000 active)."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/167931-torrentheaven-th-general-2023-review",
+          "label": "InviteHawk NewHeaven/TorrentHeaven 2023 review",
+          "date": "2023-07-07",
+          "note": "Review states the tracker launched in 2004 and lists ratio difficulty Hard."
+        }
+      ],
+      "updated": "2026-11-09"
+    },
+    "NightBloom": {
+      "fields": {
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Prowlarr/Indexers/blob/master/definitions/v11/nightbloom-api.yml",
+          "label": "Prowlarr NightBloom indexer definition",
+          "date": "2026-12-16",
+          "note": "Definition exposes a freeleech-only search filter; tracker policy page is not public."
+        }
+      ]
+    },
+    "OldToons": {
+      "fields": {
+        "Users": "32,200",
+        "Torrents": "35,900",
+        "Peers": "311,072"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178835-oldtoonsworld-otw-cartoons-2026-review",
+          "label": "InviteHawk OldToons 2026 review",
+          "date": "2026-02-09",
+          "note": "Review states 32.2K users and 35.9K torrents."
+        },
+        {
+          "url": "https://opensignup.xyz/posts/39-oldtoons",
+          "label": "OpenSignup OldToons statistics post",
+          "date": "2025-12-20",
+          "note": "Stats: 311,072 peers = 309,964 seeders + 1,108 leechers."
+        }
+      ],
+      "updated": "2026-02-09"
+    },
+    "OnlyEncodes+": {
+      "fields": {
+        "Torrents": "133,396",
+        "Peers": "717,582"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1yaia61/onlyencodes_oe_open_application/",
+          "label": "r/OpenSignups OnlyEncodes+ application post",
+          "date": "2026-12-03",
+          "note": "Peers = 717,134 seeders + 448 leechers; post also announces 30 days site-wide freeleech."
+        }
+      ],
+      "updated": "2026-12-03"
+    },
+    "OurBits": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Moderate",
+        "Freeleech": "Partial",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178341-ourbits-ob-high-definition-hd-2026-review",
+          "label": "InviteHawk OurBits 2026 review",
+          "date": "2026-01-05",
+          "note": "Review lists ratio based, maintain ratio Medium/Hard, freeleech split across 100%/50%/normal torrents, and bonus points."
+        }
+      ]
+    },
+    "Phoenix Project": {
+      "fields": {
+        "Users": "1,600",
+        "Torrents": "29,700"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178457-phoenix-project-pp-macos-software-2026-review",
+          "label": "InviteHawk Phoenix Project 2026 review",
+          "date": "2026-01-08",
+          "note": "Review states 1.6K users (maximum 5,000) and 29.7K torrents; peers not stated."
+        }
+      ],
+      "updated": "2026-01-08"
+    },
+    "PixelCove": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Birthdate": "2019"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178431-pixelcove-pxc-games-2026-review",
+          "label": "InviteHawk PixelCove 2026 review",
+          "date": "2026-01-07",
+          "note": "Review lists maintain ratio Easy/Medium and activity of 7 years; tracker launched in 2019."
+        }
+      ]
+    },
+    "PolishTorrent": {
+      "fields": {
+        "Torrents": "27,012",
+        "Peers": "101,203",
+        "Ratio Diff": "Easy",
+        "Birthdate": "2024"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1xw7zmb/polishtorrenttop_ptt_open_registration/",
+          "label": "r/OpenSignups PolishTorrent open registration post",
+          "date": "2026-11-14",
+          "note": "24,314 alive and 2,698 dead torrents; peers = 100,755 seeders + 448 leechers; tracker active since January 2024. Total users not stated."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/175030-polishtorrent-ptt-general-2025-review",
+          "label": "InviteHawk PolishTorrent 2025 review",
+          "date": "2025-02-05",
+          "note": "Review lists maintain ratio Easy, freeleech, bonus points, and a 7-day seeding rule."
+        }
+      ],
+      "updated": "2026-11-14"
+    },
+    "PolishTracker": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/165525-polishtracker-pte-general-2023-review",
+          "label": "InviteHawk PolishTracker 2023 review",
+          "date": "2023-01-05",
+          "note": "Review lists seed difficulty Easy and a bonus system."
+        }
+      ]
+    },
+    "Portugas": {
+      "fields": {
+        "Users": "6,215",
+        "Torrents": "57,067",
+        "Peers": "85,089"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/260-portugas",
+          "label": "OpenSignup Portugas statistics post",
+          "date": "2026-06-18",
+          "note": "Active users 5,833; peers = 84,608 seeders + 481 leechers."
+        }
+      ],
+      "updated": "2026-06-18"
+    },
+    "PTFiles": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Birthdate": "2009"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178489-ptfiles-ptf-general-2026-review",
+          "label": "InviteHawk PTFiles 2026 review",
+          "date": "2026-01-09",
+          "note": "Review header says maintain ratio Medium, but prose says ratio is easy; recorded as Moderate with that conflict."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/120959-ptfiles-ptf-general-2020-review",
+          "label": "InviteHawk PTFiles 2020 review",
+          "date": "2020-01-11",
+          "note": "Review states tracker birthday 2009-05-28."
+        }
+      ]
+    },
+    "PThome": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Freeleech": "Yes",
+        "Points": "Yes",
+        "Hit & Run": "Yes",
+        "Birthdate": "2018"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/174926-pthome-pth-general-2025-review",
+          "label": "InviteHawk PThome 2025 review",
+          "date": "2025-02-02",
+          "note": "Review lists maintain ratio Easy and about 20K users with 40K torrents."
+        },
+        {
+          "url": "https://t.me/s/mypthome",
+          "label": "PThome official Telegram channel",
+          "date": "2025-08-15",
+          "note": "Channel announces site-wide freeleech events."
+        },
+        {
+          "url": "https://www.ptyqm.com/30460.html",
+          "label": "PTYQM PThome guide",
+          "date": "2022-08-01",
+          "note": "States PThome was founded in late 2018."
+        }
+      ]
+    },
+    "punck-tracker": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/175489-punks-horror-tracker-pht-movies-2025-review",
+          "label": "InviteHawk punck-tracker 2025 review",
+          "date": "2025-03-10",
+          "note": "Review lists seed difficulty Easy and bonus system Yes."
+        }
+      ]
+    },
+    "PuroVicio": {
+      "fields": {
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/142881-purovicio-general-2021-review",
+          "label": "InviteHawk PuroVicio 2021 review",
+          "date": "2021-04-05",
+          "note": "Review lists seed difficulty Medium and bonus system Yes."
+        }
+      ]
+    },
+    "Racing4Everyone": {
+      "fields": {
+        "Freeleech": "Partial"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/trackers/comments/1d28kyi/how_to_get_freeleech_tokens_on_racing4everyone/",
+          "label": "r/trackers Racing4Everyone freeleech token thread",
+          "date": "2024-05-27",
+          "note": "Users discuss freeleech tokens; Jackett freeleech-only search also supports this tracker."
+        }
+      ]
+    },
+    "RacingForMe": {
+      "fields": {
+        "Freeleech": "Yes",
+        "Hit & Run": "Yes",
+        "Join Diff": "Tough"
+      },
+      "sources": [
+        {
+          "url": "https://www.racingfor.me/guides/RFM-Guide-Members.pdf",
+          "label": "RacingForMe official member guide",
+          "date": "2026-11-20",
+          "note": "Guide covers free/neutral labels, freeleech tokens and events, H&R rule, and invite-only joining."
+        }
+      ]
+    },
+    "Rastastugan": {
+      "fields": {
+        "Users": "6,112",
+        "Torrents": "22,745",
+        "Peers": "58,446"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1rgm5ln/rastastugan_celebrating_1_year_birthday_freeleech/",
+          "label": "r/OpenSignups Rastastugan birthday post",
+          "date": "2026-02-28",
+          "note": "Post date approximated from Reddit relative timestamp; peers = 58,118 seeders + 328 leechers."
+        }
+      ],
+      "updated": "2026-02-28"
+    },
+    "Red Angel": {
+      "fields": {
+        "Peers": "609",
+        "Codebase": "Custom"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenedSignups/comments/1xubll8/red_angel_hungarian_english_general_open/",
+          "label": "r/OpenedSignups Red Angel open post",
+          "date": "2026-11-12",
+          "note": "Statistics checked 12 November 2026: 608 seeding + 1 downloading peers."
+        },
+        {
+          "url": "https://trackersignup.org/posts/334-red-angel",
+          "label": "TrackerSignup Red Angel post",
+          "date": "2026-11-06",
+          "note": "Post tags tracker as custom."
+        }
+      ],
+      "updated": "2026-11-12"
+    },
+    "ReelFliX": {
+      "fields": {
+        "Torrents": "125,615",
+        "Peers": "408,326"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1w1nn5t/reelflix/",
+          "label": "r/OpenSignups ReelFliX post",
+          "date": "2026-12-02",
+          "note": "Post date approximated from Reddit relative timestamp; peers = 407,604 seeders + 722 leechers. User count in post was active-only, so existing total users were kept."
+        }
+      ],
+      "updated": "2026-12-02"
+    },
+    "Retroflix": {
+      "fields": {
+        "Users": "3,200",
+        "Torrents": "29,700",
+        "Codebase": "NexusPHP"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178458-retroflix-rf-general-2026-review",
+          "label": "InviteHawk Retroflix 2026 review",
+          "date": "2026-01-08",
+          "note": "Review states 3.2K users (maximum 16,000), 29.7K torrents, and NexusPHP script; peers not stated."
+        }
+      ],
+      "updated": "2026-01-08"
+    },
+    "RetroMoviesClub": {
+      "fields": {
+        "Freeleech": "Yes",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/trackers/comments/1sztf5x/may_2026_tracker_events/",
+          "label": "r/trackers May 2026 tracker events",
+          "date": "2026-05-01",
+          "note": "Lists a Retro Movies Club freeleech event; UNIT3D announce carries freeleech percentage."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/179483-retro-movies-club-rmc-classic-content-2026-review",
+          "label": "InviteHawk Retro Movies Club 2026 review",
+          "date": "2026-05-02",
+          "note": "Review lists bonus system Yes and ratio Easy."
+        }
+      ],
+      "updated": "2026-05-02"
+    },
+    "RevolutionTT": {
+      "fields": {
+        "Ratio Diff": "Tough"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/storefront/product/829-revolutiontt-revtt",
+          "label": "InviteHawk RevolutionTT storefront page",
+          "date": "2026-11-16",
+          "note": "Page updated 16 November 2026 describing ratio as exceptionally hard to maintain without donating."
+        }
+      ]
+    },
+    "RocketHD": {
+      "fields": {
+        "Users": "1,577",
+        "Torrents": "38,539"
+      },
+      "sources": [
+        {
+          "url": "https://trackersignup.org/posts/201-rockethd",
+          "label": "TrackerSignup RocketHD statistics post",
+          "date": "2026-04-01",
+          "note": "Movies 24,482 and TV 14,057; no peer count published."
+        }
+      ],
+      "updated": "2026-04-01"
+    },
+    "SceneHD": {
+      "fields": {
+        "Codebase": "TBDev"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/179235-scenehd-shd-hd-2026-review",
+          "label": "InviteHawk SceneHD 2026 review",
+          "date": "2026-03-31",
+          "note": "Review table says PHP script TBDev / XBTIT; TBDev listed first."
+        }
+      ]
+    },
+    "SceneLinks": {
+      "fields": {
+        "Ratio": "Yes",
+        "Codebase": "UNIT3D"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/171233-open-scenelinks-general",
+          "label": "InviteHawk SceneLinks open-signup post",
+          "date": "2024-02-19",
+          "note": "Describes SceneLinks as a Romanian ratio-based tracker."
+        },
+        {
+          "url": "https://github.com/Jackett/Jackett/issues/14702",
+          "label": "Jackett SceneLinks issue",
+          "date": "2023-11-07",
+          "note": "Lists engine UNIT3D 7.0.3."
+        }
+      ]
+    },
+    "SceneTime": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178365-scenetime-st-general-2026-review",
+          "label": "InviteHawk SceneTime 2026 review",
+          "date": "2026-01-06",
+          "note": "Review lists maintain ratio Easy."
+        }
+      ]
+    },
+    "SeedCore": {
+      "fields": {
+        "Peers": "111,924",
+        "Ratio": "Yes",
+        "Birthdate": "2026"
+      },
+      "sources": [
+        {
+          "url": "https://trackersignup.org/posts/327-seedcore",
+          "label": "TrackerSignup SeedCore statistics post",
+          "date": "2026-10-31",
+          "note": "Peers = 111,639 seeders + 285 leechers; ratio rule 1.0 or 3 days seeding; relaunched as SeedCore in 2026."
+        },
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1udxwww/seedcorenet_open_signup_ex_rotorrentinfo/",
+          "label": "r/OpenSignups SeedCore launch post",
+          "date": "2026-05-25",
+          "note": "Describes SeedCore as the relaunch of RoTorrent.info."
+        }
+      ],
+      "updated": "2026-10-31"
+    },
+    "Share Friends Project": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/147460-share-friends-projekt-sfp-general-2021-review",
+          "label": "InviteHawk Share Friends Projekt 2021 review",
+          "date": "2021-06-02",
+          "note": "Review lists seed difficulty Easy."
+        }
+      ]
+    },
+    "Shareisland": {
+      "fields": {
+        "Users": "6,933",
+        "Torrents": "61,621",
+        "Peers": "72,123"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/111-shareisland",
+          "label": "OpenSignup Shareisland statistics post",
+          "date": "2026-01-22",
+          "note": "Active users 2,717; peers = 71,464 seeders + 659 leechers."
+        }
+      ],
+      "updated": "2026-01-22"
+    },
+    "SkipTheCommercials": {
+      "fields": {
+        "Users": "1,394",
+        "Torrents": "12,581",
+        "Peers": "21,067"
+      },
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/OpenSignups/comments/1t5m51x/applications_are_open_for_1_week_freeleech_double/",
+          "label": "r/OpenSignups SkipTheCommercials application post",
+          "date": "2026-05-06",
+          "note": "Peers = 21,060 seeders + 7 leechers; post labels 1,394 as active total."
+        }
+      ],
+      "updated": "2026-05-06"
+    },
+    "SportsCult": {
+      "fields": {
+        "Codebase": "XBTIT"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178836-sportscult-sc-sport-2026-review",
+          "label": "InviteHawk SportsCult 2026 review",
+          "date": "2026-02-09",
+          "note": "Review footer lists PHP script XBTIT."
+        }
+      ]
+    },
+    "Spirit of Revolution": {
+      "fields": {
+        "Users": "500",
+        "Torrents": "16,000",
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.sb-innovation.de/showthread.php?35824-Liste-aktueller-deutscher-Torrent-Tracker-V2",
+          "label": "SB-Innovation German tracker list",
+          "date": "2026-11-09",
+          "note": "Lists about 0.5K users and 16,000 total torrents (15,000 active)."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/162636-spirit-of-revolution-sor-general-2022-review",
+          "label": "InviteHawk Spirit of Revolution 2022 review",
+          "date": "2022-07-12",
+          "note": "Review lists seed difficulty Easy/Medium."
+        }
+      ],
+      "updated": "2026-11-09"
+    },
+    "SpringSunday": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Join Diff": "Tough",
+        "Birthdate": "2010"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178780-springsunday-ssd-high-definition-2026-review",
+          "label": "InviteHawk SpringSunday 2026 review",
+          "date": "2026-02-04",
+          "note": "Review lists maintain ratio Easy/Medium and says tracker was founded in 2010."
+        },
+        {
+          "url": "https://blog.treehappy.cn/2026/01/19/pt%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97",
+          "label": "Treehappy Chinese PT guide",
+          "date": "2026-01-19",
+          "note": "Guide describes SpringSunday as hard to enter; classified Tough."
+        }
+      ]
+    },
+    "Swarmazon": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178438-swarmazon-general-2026-review",
+          "label": "InviteHawk Swarmazon 2026 review",
+          "date": "2026-01-07",
+          "note": "Review lists maintain ratio Easy."
+        }
+      ]
+    },
+    "Tasmanit": {
+      "fields": {
+        "Torrents": "62,000"
+      },
+      "sources": [
+        {
+          "url": "https://t0rrentinvites.com/showthread.php?tid=18622",
+          "label": "TorrentInvites Tasmanit 2026 review",
+          "date": "2026-07-28",
+          "note": "Review states over 22,000 users and more than 62,000 torrents."
+        }
+      ],
+      "updated": "2026-07-28"
+    },
+    "TeamFlix": {
+      "fields": {
+        "Users": "2,520",
+        "Torrents": "29,855",
+        "Ratio Diff": "Moderate",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://trackersignup.org/posts/354-teamflix",
+          "label": "TrackerSignup TeamFlix statistics post",
+          "date": "2026-12-03",
+          "note": "Users 2,520 and torrents 29,855; no peer count published."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/179487-teamflix-general-2026-review",
+          "label": "InviteHawk TeamFlix 2026 review",
+          "date": "2026-05-02",
+          "note": "Review lists maintain ratio Medium and bonus system Yes."
+        }
+      ],
+      "updated": "2026-12-03"
+    },
+    "The Falling Angels": {
+      "fields": {
+        "Ratio Diff": "Tough"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/179480-the-falling-angels-tfa-general-2026-review",
+          "label": "InviteHawk The Falling Angels 2026 review",
+          "date": "2026-05-02",
+          "note": "Review lists maintain ratio Hard and bonus system Yes."
+        }
+      ]
+    },
+    "The Leach Zone": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Easy",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/170510-the-leach-zone-tlz-general-2024-review",
+          "label": "InviteHawk The Leach Zone 2024 review",
+          "date": "2024-01-01",
+          "note": "Review lists ratio based, maintain ratio Easy, and bonus system Yes."
+        }
+      ]
+    },
+    "The New Retro": {
+      "fields": {
+        "Ratio Diff": "Moderate",
+        "Birthdate": "2015"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/146384-the-new-retro-2021-review",
+          "label": "InviteHawk The New Retro 2021 review",
+          "date": "2021-05-19",
+          "note": "Review lists maintain ratio Medium, bonus system Yes, and says tracker was established in 2015."
+        }
+      ]
+    },
+    "The Shinning": {
+      "fields": {
+        "Ratio Diff": "Easy",
+        "Birthdate": "2010"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/170524-the-shinning-tsh-general-2024-review",
+          "label": "InviteHawk The Shinning 2024 review",
+          "date": "2024-01-02",
+          "note": "Review lists maintain ratio Easy, bonus system Yes, and tracker active since 2010. A German tracker list later removed the tracker as down in December 2024."
+        }
+      ]
+    },
+    "TNTracker": {
+      "fields": {
+        "Torrents": "72,500",
+        "Ratio Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178713-tntracker-tnt-general-2026-review",
+          "label": "InviteHawk TNTracker 2026 review",
+          "date": "2026-01-30",
+          "note": "Review states 72.5K torrents and maintain ratio Easy/Medium; users not stated."
+        }
+      ],
+      "updated": "2026-01-30"
+    },
+    "Torrent Explosiv": {
+      "fields": {
+        "Ratio Diff": "Easy"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/105957-torrent-explosiv-general-2019-review",
+          "label": "InviteHawk Torrent-Explosiv 2019 review",
+          "date": "2019-01-30",
+          "note": "Review lists seed difficulty Easy and bonus system Yes."
+        },
+        {
+          "url": "https://github.com/Prowlarr/Indexers/issues/529",
+          "label": "Prowlarr Explosiv World issue",
+          "date": "2025-03-10",
+          "note": "Tracker renamed from Torrent Explosiv to Explosiv World on 6 March 2025."
+        }
+      ]
+    },
+    "Torrenteros": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Moderate",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/179477-torrenteros-ttr-general-2026-review",
+          "label": "InviteHawk Torrenteros 2026 review",
+          "date": "2026-05-02",
+          "note": "Review lists ratio based, maintain ratio Medium, and bonus system Yes."
+        }
+      ]
+    },
+    "Upscale Vault": {
+      "fields": {
+        "Users": "4,870",
+        "Torrents": "1,105",
+        "Peers": "3,115",
+        "Ratio": "Yes",
+        "Ratio Diff": "Easy",
+        "Freeleech": "Yes",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/182-upscale-vault",
+          "label": "OpenSignup Upscale Vault statistics post",
+          "date": "2026-03-18",
+          "note": "Active users 4,810; peers = 3,110 seeders + 5 leechers."
+        },
+        {
+          "url": "https://www.invitehawk.com/topic/178506-upscale-vault-general-2026-review",
+          "label": "InviteHawk Upscale Vault 2026 review",
+          "date": "2026-01-09",
+          "note": "Review lists ratio based, maintain ratio Easy, and bonus system Yes."
+        },
+        {
+          "url": "https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Definitions/upscalevault.yml",
+          "label": "Jackett Upscale Vault definition",
+          "date": "2026-12-18",
+          "note": "Definition includes a freeleech-only search filter, indicating freeleech support."
+        }
+      ],
+      "updated": "2026-01-09"
+    },
+    "TmGHuB": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Easy",
+        "Freeleech": "Yes",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/166693-tmghub-general-2023-review",
+          "label": "InviteHawk TmGHuB 2023 review",
+          "date": "2023-04-28",
+          "note": "Review lists ratio based, maintain ratio Easy, bonus system Yes, and says most torrents are freeleech. Older user and torrent counts were not applied."
+        }
+      ]
+    },
+    "Torrentleech.pl": {
+      "fields": {
+        "Hit & Run": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://torrentleech.pl/rules.php",
+          "label": "Torrentleech.pl official rules",
+          "date": "2026-12-18",
+          "note": "Rules ban hit-and-run and require minimum seeding time (2 hours, or longer depending on ratio)."
+        }
+      ],
+      "updated": "2026-12-18"
+    },
+    "TurkSeed": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Easy",
+        "Points": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178929-turkseedcom-tsrg-general-2026-review",
+          "label": "InviteHawk TurkSeed 2026 review",
+          "date": "2026-02-19",
+          "note": "Review lists ratio based, maintain ratio Easy, and bonus system Yes."
+        }
+      ],
+      "updated": "2026-02-19"
+    },
+    "TV-Vault": {
+      "fields": {
+        "Join Diff": "Moderate"
+      },
+      "sources": [
+        {
+          "url": "https://www.invitehawk.com/topic/178385-tv-vault-tvv-old-tv-shows-2026-review",
+          "label": "InviteHawk TV-Vault 2026 review",
+          "date": "2026-01-06",
+          "note": "Review says invites are not too hard to come by and Power Users receive an invite or two each month; classified Moderate."
+        }
+      ],
+      "updated": "2026-01-06"
+    },
+    "upload.cx": {
+      "fields": {
+        "Torrents": "98,440"
+      },
+      "sources": [
+        {
+          "url": "https://opensignup.xyz/posts/309-ulcx",
+          "label": "OpenSignup upload.cx statistics post",
+          "date": "2026-10-03",
+          "note": "Post lists 98,440 torrents, 5,196 active users, and 793,245 seeders; total user and peer counts not published."
+        }
+      ],
+      "updated": "2026-10-03"
+    },
+    "VietMediaF": {
+      "fields": {
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Definitions/vietmediaf.yml",
+          "label": "Jackett VietMediaF definition",
+          "date": "2026-12-18",
+          "note": "Definition includes a freeleech-only search filter; autobrr freeleech table also lists freeleech percent support."
+        }
+      ]
+    },
+    "Zenith": {
+      "fields": {
+        "Freeleech": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://autobrr.com/filters/freeleech",
+          "label": "autobrr freeleech support table",
+          "date": "2026-09-15",
+          "note": "Table lists full freeleech support for Zenith; Jackett definition also has a freeleech-only search filter."
+        }
+      ]
+    },
+    "Xbtmusic": {
+      "fields": {
+        "Ratio": "Yes",
+        "Ratio Diff": "Moderate",
+        "Points": "No"
+      },
+      "sources": [
+        {
+          "url": "https://t0rrentinvites.com/showthread.php?tid=9690",
+          "label": "TorrentInvites Xbtmusic 2025 review",
+          "date": "2025-09-27",
+          "note": "Review describes ratio-based tracker with maintain ratio Easy/Medium and bonus N/A, so Ratio Diff is classified Moderate and Points No."
+        }
+      ],
+      "updated": "2025-09-27"
+    },
+    "Utopia": {
+      "fields": {
+        "Ratio": "Yes",
+        "Hit & Run": "Yes"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/Jackett/Jackett/issues/14368",
+          "label": "Jackett UTOPIA indexer request",
+          "date": "2023-05-23",
+          "note": "Tracker details state minimum seeding time 72 hours and minimum ratio 0.4."
+        }
+      ],
+      "updated": "2023-05-23"
+    }
+  }
+}

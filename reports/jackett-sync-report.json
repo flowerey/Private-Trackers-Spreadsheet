@@ -1,0 +1,381 @@
+{
+  "generatedAt": "2026-12-18T15:59:51.934Z",
+  "sourceCommit": "8a05c8639af879fa9dd71b9f602b7c00e3951ba6",
+  "counts": {
+    "definitions": 592,
+    "indexers": 86,
+    "uniqueTrackers": 446,
+    "matched": 185,
+    "candidates": 2,
+    "excluded": 259,
+    "ignored": 0,
+    "duplicatesMerged": 47,
+    "errors": 0,
+    "unmappedCategories": []
+  },
+  "ignored": [],
+  "duplicatesMerged": [
+    {
+      "canonicalName": "1ptbar",
+      "aliases": [
+        "1ptbar",
+        "1ptbar (API)"
+      ]
+    },
+    {
+      "canonicalName": "13City",
+      "aliases": [
+        "13City",
+        "13City (API)"
+      ]
+    },
+    {
+      "canonicalName": "alingPT",
+      "aliases": [
+        "alingPT",
+        "alingPT (API)"
+      ]
+    },
+    {
+      "canonicalName": "baoziPT",
+      "aliases": [
+        "baoziPT",
+        "baoziPT (API)"
+      ]
+    },
+    {
+      "canonicalName": "Cathode-Ray.Tube",
+      "aliases": [
+        "CRT2FA",
+        "Cathode-Ray.Tube"
+      ]
+    },
+    {
+      "canonicalName": "CrabPT",
+      "aliases": [
+        "CrabPT (蟹黄堡)",
+        "CrabPT (蟹黄堡) (API)"
+      ]
+    },
+    {
+      "canonicalName": "cyanbug (大青虫)",
+      "aliases": [
+        "cyanbug (大青虫)",
+        "cyanbug (大青虫) (API)"
+      ]
+    },
+    {
+      "canonicalName": "CrnaBerza",
+      "aliases": [
+        "CrnaBerza",
+        "CrnaBerza2FA"
+      ]
+    },
+    {
+      "canonicalName": "DasUnerwartete",
+      "aliases": [
+        "Das Unerwartete",
+        "Das Unerwartete (API)"
+      ]
+    },
+    {
+      "canonicalName": "Depth Studio",
+      "aliases": [
+        "Depth Studio",
+        "Depth Studio (API)"
+      ]
+    },
+    {
+      "canonicalName": "DaXiangJiao (大香蕉)",
+      "aliases": [
+        "DaXiangJiao (大香蕉)",
+        "DaXiangJiao (大香蕉) (API)"
+      ]
+    },
+    {
+      "canonicalName": "DiscFan",
+      "aliases": [
+        "DiscFan",
+        "DiscFan (API)"
+      ]
+    },
+    {
+      "canonicalName": "Empornium",
+      "aliases": [
+        "Empornium",
+        "Empornium2FA"
+      ]
+    },
+    {
+      "canonicalName": "Fappaizuri",
+      "aliases": [
+        "Fappaizuri",
+        "Fappaizuri2FA"
+      ]
+    },
+    {
+      "canonicalName": "Free Farm (自由农场)",
+      "aliases": [
+        "Free Farm (自由农场)",
+        "Free Farm (自由农场) (API)"
+      ]
+    },
+    {
+      "canonicalName": "HappyFappy",
+      "aliases": [
+        "HappyFappy",
+        "HappyFappy2FA"
+      ]
+    },
+    {
+      "canonicalName": "HDBao",
+      "aliases": [
+        "HDBao",
+        "HDBao (API)"
+      ]
+    },
+    {
+      "canonicalName": "HD-Space",
+      "aliases": [
+        "HD-Space",
+        "HD-SpaceCookie"
+      ]
+    },
+    {
+      "canonicalName": "HDVideo",
+      "aliases": [
+        "HDVideo",
+        "HDVideo (API)"
+      ]
+    },
+    {
+      "canonicalName": "HellasHut",
+      "aliases": [
+        "HellasHut",
+        "HellasHut (API)"
+      ]
+    },
+    {
+      "canonicalName": "Kufei (库非)",
+      "aliases": [
+        "Kufei (库非)",
+        "Kufei (库非) (API)"
+      ]
+    },
+    {
+      "canonicalName": "lajidui",
+      "aliases": [
+        "lajidui",
+        "lajidui (API)"
+      ]
+    },
+    {
+      "canonicalName": "Kufirc",
+      "aliases": [
+        "Kufirc",
+        "Kufirc2FA"
+      ]
+    },
+    {
+      "canonicalName": "LongPT",
+      "aliases": [
+        "LongPT",
+        "LongPT (API)"
+      ]
+    },
+    {
+      "canonicalName": "LemonHD.net",
+      "aliases": [
+        "LemonHD.net",
+        "LemonHD.net (API)"
+      ]
+    },
+    {
+      "canonicalName": "Musopia (音乐乌托邦)",
+      "aliases": [
+        "Musopia (音乐乌托邦)",
+        "Musopia (音乐乌托邦) (API)"
+      ]
+    },
+    {
+      "canonicalName": "NicePT",
+      "aliases": [
+        "NicePT",
+        "NicePT (API)"
+      ]
+    },
+    {
+      "canonicalName": "OshenPT",
+      "aliases": [
+        "OshenPT",
+        "OshenPT (API)"
+      ]
+    },
+    {
+      "canonicalName": "PhoenixPT (凤凰PT)",
+      "aliases": [
+        "PhoenixPT (凤凰PT)",
+        "PhoenixPT (凤凰PT) (API)"
+      ]
+    },
+    {
+      "canonicalName": "PixelCove",
+      "aliases": [
+        "PixelCove",
+        "PixelCove2FA"
+      ]
+    },
+    {
+      "canonicalName": "PTCafe (咖啡)",
+      "aliases": [
+        "PTCafe (咖啡)",
+        "PTCafe (咖啡) (API)"
+      ]
+    },
+    {
+      "canonicalName": "PTSBAO (烧包)",
+      "aliases": [
+        "PTSBAO (API)",
+        "PTSBAO (烧包)"
+      ]
+    },
+    {
+      "canonicalName": "PT GTK",
+      "aliases": [
+        "PT GTK",
+        "PT GTK (API)"
+      ]
+    },
+    {
+      "canonicalName": "PTSKIT",
+      "aliases": [
+        "PTSKIT",
+        "PTSKIT (API)"
+      ]
+    },
+    {
+      "canonicalName": "PTzone",
+      "aliases": [
+        "PTzone",
+        "PTzone (API)"
+      ]
+    },
+    {
+      "canonicalName": "PWTorrents",
+      "aliases": [
+        "PWTorrents",
+        "PWTorrents2FA"
+      ]
+    },
+    {
+      "canonicalName": "RailgunPT",
+      "aliases": [
+        "RailgunPT",
+        "RailgunPT (API)"
+      ]
+    },
+    {
+      "canonicalName": "SoulVoice (聆音Club)",
+      "aliases": [
+        "SoulVoice (聆音Club)",
+        "SoulVoice (聆音Club) (API)"
+      ]
+    },
+    {
+      "canonicalName": "ToTheGlory",
+      "aliases": [
+        "ToTheGlory",
+        "ToTheGlory2FA"
+      ]
+    },
+    {
+      "canonicalName": "TreZzoR",
+      "aliases": [
+        "TreZzoR",
+        "TreZzoRCookie"
+      ]
+    },
+    {
+      "canonicalName": "UltraHD",
+      "aliases": [
+        "UltraHD",
+        "UltraHD (API)"
+      ]
+    },
+    {
+      "canonicalName": "VC-Lib",
+      "aliases": [
+        "VC-Lib",
+        "VC-Lib (API)"
+      ]
+    },
+    {
+      "canonicalName": "XDY (修道院)",
+      "aliases": [
+        "XDY (修道院)",
+        "XDY (修道院) (API)"
+      ]
+    },
+    {
+      "canonicalName": "xloli",
+      "aliases": [
+        "xloli",
+        "xloli (API)"
+      ]
+    },
+    {
+      "canonicalName": "XWT-Classics",
+      "aliases": [
+        "XWT-Classics",
+        "XWT-Classics2FA"
+      ]
+    },
+    {
+      "canonicalName": "XtremeWrestlingTorrents",
+      "aliases": [
+        "XWtorrents",
+        "XWtorrents2FA"
+      ]
+    },
+    {
+      "canonicalName": "ZmPT (织梦)",
+      "aliases": [
+        "ZmPT (织梦)",
+        "ZmPT (织梦) (API)"
+      ]
+    }
+  ],
+  "missingCategoryMappings": [
+    {
+      "name": "Across The Tasman",
+      "origin": "src/Jackett.Common/Definitions/acrossthetasman.yml"
+    },
+    {
+      "name": "Aussierul.es",
+      "origin": "src/Jackett.Common/Definitions/aussierules.yml"
+    },
+    {
+      "name": "LosslessClub",
+      "origin": "src/Jackett.Common/Definitions/losslessclub.yml"
+    },
+    {
+      "name": "ToTheGlory",
+      "origin": "src/Jackett.Common/Definitions/totheglory.yml"
+    },
+    {
+      "name": "TranceTraffic",
+      "origin": "src/Jackett.Common/Definitions/trancetraffic.yml"
+    },
+    {
+      "name": "ToTheGlory2FA",
+      "origin": "src/Jackett.Common/Definitions/totheglory2fa.yml"
+    },
+    {
+      "name": "YemaPT",
+      "origin": "src/Jackett.Common/Definitions/yemapt.yml"
+    }
+  ],
+  "unmappedCategories": [],
+  "errors": [],
+  "warnings": []
+}

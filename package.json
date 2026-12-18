@@ -1,7 +1,7 @@
 {
   "name": "private-trackers-spreadsheet",
-  "version": "1.0.0",
-  "description": "[Private Trackers Spreadsheet](https://hdvinnie.github.io/Private-Trackers-Spreadsheet/) - This comparative table of torrent trackers originates from discussions on [Reddit](https://www.reddit.com/r/trackers/comments/ehd7oy/new_private_trackers_spreadsheet/).",
+  "version": "2.0.0",
+  "description": "[Private Trackers Spreadsheet](https://hdvinnie.github.io/Private-Trackers-Spreadsheet/) - A curated, research-backed directory of private BitTorrent tracker statistics.",
   "dependencies": {
     "undici": "^6.19.8"
   },
@@ -10,6 +10,8 @@
   },
   "scripts": {
     "update:jackett": "bun run read.js",
+    "validate": "bun run scripts/validate.js",
+    "normalize": "bun run scripts/migrate.js",
     "dev": "bun run bun.server.ts",
     "start": "bun run bun.server.ts"
   }
